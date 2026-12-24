@@ -1,0 +1,78 @@
+{
+  "servers": {
+    "filesystem": {
+      "name": "本地文件（内置）",
+      "description": "读写 data/sandbox 目录下的文件，用于让 Agent 产出文档和代码",
+      "enabled": true,
+      "builtin": true,
+      "tools": [
+        "sandbox_list",
+        "sandbox_read",
+        "sandbox_write"
+      ],
+      "command": "",
+      "args": [],
+      "env": {}
+    },
+    "notes": {
+      "name": "团队白板（内置）",
+      "description": "共享备忘录：Agent 可以把结论写到团队白板，供其他角色查阅",
+      "enabled": true,
+      "builtin": true,
+      "tools": [
+        "notes_add",
+        "notes_list"
+      ],
+      "command": "",
+      "args": [],
+      "env": {}
+    },
+    "amap-maps": {
+      "name": "高德地图 MCP",
+      "description": "外部 stdio MCP 示例：高德地图（需安装并配置 AMAP_MAPS_API_KEY）",
+      "enabled": false,
+      "builtin": false,
+      "tools": [],
+      "command": "npx",
+      "args": [
+        "-y",
+        "@amap/amap-maps-mcp-server"
+      ],
+      "env": {
+        "AMAP_MAPS_API_KEY": ""
+      }
+    },
+    "fetch": {
+      "name": "Fetch MCP",
+      "description": "外部 stdio MCP 示例：抓取网页并转 Markdown（uvx 安装 mcp-server-fetch）",
+      "enabled": false,
+      "builtin": false,
+      "tools": [],
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch"
+      ],
+      "env": {}
+    },
+    "board": {
+      "name": "线路板智造 MES（内置模拟）",
+      "description": "PCB 工厂 MES 演示数据：订单/交期、工序产能与瓶颈、WIP、原材料库存、设备状态、KPI、急单插单影响评估（PCB 行业演示）",
+      "enabled": false,
+      "builtin": false,
+      "tools": [
+        "board_orders",
+        "board_capacity",
+        "board_wip",
+        "board_materials",
+        "board_equipment",
+        "board_kpi",
+        "board_express_impact"
+      ],
+      "command": "node",
+      "args": [
+        "src/mcp-servers/pcb-mes/pcb-mes-mcp.mjs"
+      ],
+      "env": {}
+    }
+  }
+}

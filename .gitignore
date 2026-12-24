@@ -1,0 +1,25 @@
+# ---- 依赖与构建产物 ----
+node_modules/
+dist/
+*.log
+*.log.*
+
+# ---- 密钥与本地配置（.env.example / config/config.example.json 可提交）----
+.env
+.env.*
+!.env.example
+config/config.json
+
+# ---- 私有数据：人物画像 / 聊天记录 / Cookie / 认知日志 / 私有行业包 ----
+# 首次运行会自动从 data/profiles.example/ 复制一份占位示例到 data/profiles/
+data/profiles/
+data/sandbox/*
+!data/sandbox/.gitkeep
+
+# ---- 本地工具 / 编辑器 / 系统文件 ----
+.claude/
+.workbuddy-ai/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

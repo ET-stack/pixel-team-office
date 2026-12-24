@@ -1,0 +1,178 @@
+{
+  "demo-friend": {
+    "agentId": "demo-friend",
+    "name": "小满",
+    "avatar": "🌱",
+    "bio": "示例占位档案：温和好奇，爱热汤面、少糖奶茶和傍晚散步。",
+    "relationship": "和阿禾是午饭搭子（示例关系）。",
+    "recentMood": {
+      "negative": false,
+      "label": "平稳",
+      "source": "示例档案",
+      "reason": "示例占位数据"
+    },
+    "likes": {
+      "mifen": 16,
+      "shala": 10,
+      "naicha": 8,
+      "shuimitao": 10,
+      "kafei": -6,
+      "liulian": -10
+    },
+    "tagLikes": {
+      "热": 1,
+      "汤水": 1,
+      "甜": 1,
+      "辣": 0,
+      "咖啡因": -1,
+      "水果": 1
+    },
+    "foodReasons": {
+      "mifen": "示例偏好：喜欢热乎的汤面",
+      "naicha": "示例偏好：偶尔喝，下午之后不喝",
+      "kafei": "示例偏好：怕苦又怕失眠",
+      "liulian": "示例偏好：不太能接受榴莲的味道"
+    },
+    "rules": [
+      {
+        "id": "warm-comfort",
+        "kind": "感知",
+        "label": "热乎的更受用",
+        "delta": 6,
+        "voice": "comfort",
+        "when": {
+          "tagsAny": ["热", "汤水"]
+        },
+        "reason": "示例规则：天冷或情绪一般时，热乎的食物更受用"
+      },
+      {
+        "id": "late-caffeine",
+        "kind": "时间",
+        "label": "晚上怕失眠",
+        "delta": -8,
+        "voice": "lateDrink",
+        "when": {
+          "foodIds": ["naicha", "kafei"],
+          "hours": [21, 22, 23, 0, 1, 2, 3, 4, 5]
+        },
+        "reason": "示例规则：晚上不喝含咖啡因的饮品"
+      }
+    ],
+    "voices": {
+      "love": [
+        "哇，{food}！你怎么知道我想吃这个",
+        "{food}！今天运气真好"
+      ],
+      "like": [
+        "谢谢，{food}看起来不错",
+        "{food}正好，我收下啦"
+      ],
+      "normal": [
+        "{food}？好呀，放这儿吧",
+        "谢谢你带的{food}"
+      ],
+      "meh": [
+        "{food}啊…我今天不太饿，先放着吧",
+        "唔，{food}一般般"
+      ],
+      "dislike": [
+        "{food}我实在吃不来，谢谢你的好意",
+        "这个{food}…还是留给别人吧"
+      ],
+      "comfort": [
+        "今天有点累，{food}刚好暖暖胃",
+        "谢谢你，{food}让我心情好了一点"
+      ],
+      "lateDrink": [
+        "这么晚喝{food}会睡不着的",
+        "晚上就不喝{food}啦，心领了"
+      ],
+      "full": [
+        "吃不下啦，{food}先放着吧",
+        "已经吃撑了，{food}真的不用了"
+      ],
+      "hungry": [
+        "正好饿了，{food}太及时了",
+        "肚子咕咕叫，{food}救急"
+      ]
+    }
+  },
+  "demo-colleague": {
+    "agentId": "demo-colleague",
+    "name": "阿禾",
+    "avatar": "🌾",
+    "bio": "示例占位档案：踏实、话少，午饭选择困难。",
+    "relationship": "和小满是午饭搭子（示例关系）。",
+    "recentMood": {
+      "negative": false,
+      "label": "平稳",
+      "source": "示例档案",
+      "reason": "示例占位数据"
+    },
+    "likes": {
+      "shala": 14,
+      "luosifen": 10,
+      "kafei": 8,
+      "zhaji": 6,
+      "naicha": -4
+    },
+    "tagLikes": {
+      "辣": 1,
+      "热": 1,
+      "咖啡因": 1,
+      "甜": -1
+    },
+    "foodReasons": {
+      "shala": "示例偏好：麻辣烫百吃不腻",
+      "kafei": "示例偏好：下午需要提神",
+      "naicha": "示例偏好：觉得太甜"
+    },
+    "rules": [
+      {
+        "id": "spicy-comfort",
+        "kind": "感知",
+        "label": "辣的解压",
+        "delta": 5,
+        "voice": "comfort",
+        "when": {
+          "tagsAny": ["辣", "解压"]
+        },
+        "reason": "示例规则：压力大的时候吃点辣的很解压"
+      }
+    ],
+    "voices": {
+      "love": [
+        "哇，{food}！正合我意",
+        "{food}，今天最好吃的东西出现了"
+      ],
+      "like": [
+        "谢谢，{food}可以",
+        "{food}，我收下了"
+      ],
+      "normal": [
+        "{food}？行，听你的",
+        "谢谢，{food}放这吧"
+      ],
+      "meh": [
+        "{food}啊…我今天胃口一般",
+        "唔，{food}先放着吧"
+      ],
+      "dislike": [
+        "{food}我不太行，谢谢",
+        "这个{food}还是算了"
+      ],
+      "comfort": [
+        "最近有点累，{food}来得正好",
+        "谢谢你，{food}挺解压的"
+      ],
+      "full": [
+        "吃撑了，{food}真吃不下了",
+        "别别别，{food}先拿走"
+      ],
+      "hungry": [
+        "正好饿了，{food}救命",
+        "{food}来得太及时了"
+      ]
+    }
+  }
+}

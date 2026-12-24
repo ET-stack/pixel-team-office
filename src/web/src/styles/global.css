@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; color: #3a2a1a; background: #fdf6ea; -webkit-font-smoothing: antialiased; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #e6cfae; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #d9b98a; }
+
+.app-shell { height: 100%; display: flex; flex-direction: column; overflow: hidden; }
+.topbar { height: 54px; flex-shrink: 0; display: flex; align-items: center; gap: 22px; padding: 0 18px; background: linear-gradient(#ffe9c9, #ffdcae); border-bottom: 3px solid #e9b97c; box-shadow: 0 3px 0 #f3d3a6; z-index: 10; }
+.tb-brand { display: flex; align-items: center; gap: 8px; }
+.tb-logo { font-size: 26px; }
+.tb-title { font-weight: 900; font-size: 18px; color: #6b3a0c; letter-spacing: .5px; }
+.tb-sub { font-size: 12px; color: #a06a2e; background: #fff5e2; padding: 2px 8px; border-radius: 999px; }
+.tb-nav { display: flex; gap: 6px; flex: 1; }
+.tb-link { display: inline-flex; align-items: center; gap: 5px; padding: 7px 14px; border-radius: 12px; text-decoration: none; color: #7a4e1d; font-size: 13.5px; font-weight: 600; border: 2px solid transparent; transition: .15s; }
+.tb-link:hover { background: #fff3df; }
+.tb-link.active { background: #fffaf2; border-color: #e9a55c; color: #8a3d00; box-shadow: 0 2px 0 #e0a565; }
+.tb-right { display: flex; align-items: center; gap: 10px; }
+.tb-status { font-size: 12px; color: #b91c1c; background: #fee2e2; padding: 3px 10px; border-radius: 999px; }
+.tb-status.ok { color: #166534; background: #dcfce7; }
+.tb-body { flex: 1; min-height: 0; overflow: hidden; }
+
+/* Element Plus 暖色主题微调 */
+:root {
+  --el-color-primary: #f08a24;
+  --el-color-primary-light-3: #f5ad63;
+  --el-color-primary-light-5: #f9c690;
+  --el-color-primary-light-7: #fcdfbe;
+  --el-color-primary-light-8: #fdedd8;
+  --el-color-primary-light-9: #fef6ec;
+  --el-color-primary-dark-2: #c96a10;
+  --el-border-radius-base: 10px;
+}

@@ -1,0 +1,474 @@
+[
+  {
+    "id": "shala",
+    "name": "麻辣烫",
+    "emoji": "🍲",
+    "category": "热食",
+    "price": 18,
+    "satiety": 32,
+    "tags": [
+      "辣",
+      "热",
+      "重口",
+      "汤水",
+      "解压"
+    ]
+  },
+  {
+    "id": "huoguo",
+    "name": "火锅",
+    "emoji": "🍲",
+    "category": "热食",
+    "price": 68,
+    "satiety": 38,
+    "tags": [
+      "辣",
+      "热",
+      "重口",
+      "汤水",
+      "解压",
+      "奢侈",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "luosifen",
+    "name": "螺蛳粉",
+    "emoji": "🍜",
+    "category": "热食",
+    "price": 16,
+    "satiety": 30,
+    "tags": [
+      "辣",
+      "热",
+      "重口",
+      "汤水",
+      "解压",
+      "气味重"
+    ]
+  },
+  {
+    "id": "shaokao",
+    "name": "烧烤",
+    "emoji": "🍢",
+    "category": "热食",
+    "price": 45,
+    "satiety": 28,
+    "tags": [
+      "辣",
+      "热",
+      "重口",
+      "解压",
+      "夜宵"
+    ]
+  },
+  {
+    "id": "guandongzhu",
+    "name": "关东煮",
+    "emoji": "🍢",
+    "category": "热食",
+    "price": 15,
+    "satiety": 18,
+    "tags": [
+      "热",
+      "咸香",
+      "汤水",
+      "解压",
+      "小吃"
+    ]
+  },
+  {
+    "id": "kaohongshu",
+    "name": "烤红薯",
+    "emoji": "🍠",
+    "category": "热食",
+    "price": 8,
+    "satiety": 18,
+    "tags": [
+      "小吃",
+      "甜",
+      "热",
+      "解压"
+    ]
+  },
+  {
+    "id": "zhaji",
+    "name": "炸鸡",
+    "emoji": "🍗",
+    "category": "热食",
+    "price": 30,
+    "satiety": 26,
+    "tags": [
+      "脆",
+      "高热量",
+      "解压",
+      "夜宵"
+    ]
+  },
+  {
+    "id": "hanbao",
+    "name": "汉堡",
+    "emoji": "🍔",
+    "category": "热食",
+    "price": 20,
+    "satiety": 24,
+    "tags": [
+      "高热量",
+      "解压"
+    ]
+  },
+  {
+    "id": "dianfenchang",
+    "name": "淀粉肠",
+    "emoji": "🌭",
+    "category": "小吃",
+    "price": 5,
+    "satiety": 10,
+    "tags": [
+      "咸香",
+      "小吃",
+      "解压"
+    ]
+  },
+  {
+    "id": "latiao",
+    "name": "辣条",
+    "emoji": "🌶️",
+    "category": "零食",
+    "price": 5,
+    "satiety": 6,
+    "tags": [
+      "辣",
+      "零食",
+      "重口",
+      "解压"
+    ]
+  },
+  {
+    "id": "naicha",
+    "name": "奶茶",
+    "emoji": "🧋",
+    "category": "饮品",
+    "price": 15,
+    "satiety": 12,
+    "tags": [
+      "甜",
+      "饮品",
+      "高热量",
+      "解压",
+      "咖啡因"
+    ]
+  },
+  {
+    "id": "kafei",
+    "name": "咖啡",
+    "emoji": "☕",
+    "category": "饮品",
+    "price": 18,
+    "satiety": 4,
+    "tags": [
+      "饮品",
+      "提神",
+      "苦",
+      "咖啡因"
+    ]
+  },
+  {
+    "id": "hongtangshui",
+    "name": "红糖热水",
+    "emoji": "🍵",
+    "category": "饮品",
+    "price": 0,
+    "satiety": 3,
+    "tags": [
+      "热",
+      "汤水",
+      "养生",
+      "解压"
+    ]
+  },
+  {
+    "id": "caomei",
+    "name": "草莓",
+    "emoji": "🍓",
+    "category": "水果",
+    "price": 25,
+    "satiety": 8,
+    "tags": [
+      "水果",
+      "甜",
+      "酸",
+      "维C"
+    ]
+  },
+  {
+    "id": "chelizi",
+    "name": "车厘子",
+    "emoji": "🍒",
+    "category": "水果",
+    "price": 80,
+    "satiety": 8,
+    "tags": [
+      "水果",
+      "甜",
+      "奢侈",
+      "维C"
+    ]
+  },
+  {
+    "id": "pingguo",
+    "name": "苹果",
+    "emoji": "🍎",
+    "category": "水果",
+    "price": 4,
+    "satiety": 10,
+    "tags": [
+      "水果",
+      "甜",
+      "脆",
+      "健康"
+    ]
+  },
+  {
+    "id": "xiangjiao",
+    "name": "香蕉",
+    "emoji": "🍌",
+    "category": "水果",
+    "price": 4,
+    "satiety": 12,
+    "tags": [
+      "水果",
+      "甜",
+      "软",
+      "健康",
+      "饱腹"
+    ]
+  },
+  {
+    "id": "xigua",
+    "name": "西瓜",
+    "emoji": "🍉",
+    "category": "水果",
+    "price": 15,
+    "satiety": 14,
+    "tags": [
+      "水果",
+      "甜",
+      "冰",
+      "汤水",
+      "解暑"
+    ]
+  },
+  {
+    "id": "putao",
+    "name": "葡萄",
+    "emoji": "🍇",
+    "category": "水果",
+    "price": 12,
+    "satiety": 8,
+    "tags": [
+      "水果",
+      "甜",
+      "酸"
+    ]
+  },
+  {
+    "id": "mangguo",
+    "name": "芒果",
+    "emoji": "🥭",
+    "category": "水果",
+    "price": 15,
+    "satiety": 10,
+    "tags": [
+      "水果",
+      "甜",
+      "软"
+    ]
+  },
+  {
+    "id": "liulian",
+    "name": "榴莲",
+    "emoji": "🍈",
+    "category": "水果",
+    "price": 120,
+    "satiety": 16,
+    "tags": [
+      "水果",
+      "甜",
+      "气味重",
+      "奢侈",
+      "高热量"
+    ]
+  },
+  {
+    "id": "lanmei",
+    "name": "蓝莓",
+    "emoji": "🫐",
+    "category": "水果",
+    "price": 25,
+    "satiety": 6,
+    "tags": [
+      "水果",
+      "酸",
+      "甜",
+      "健康",
+      "奢侈"
+    ]
+  },
+  {
+    "id": "shuimitao",
+    "name": "水蜜桃",
+    "emoji": "🍑",
+    "category": "水果",
+    "price": 10,
+    "satiety": 10,
+    "tags": [
+      "水果",
+      "甜",
+      "多汁"
+    ]
+  },
+  {
+    "id": "li",
+    "name": "梨",
+    "emoji": "🍐",
+    "category": "水果",
+    "price": 6,
+    "satiety": 10,
+    "tags": [
+      "水果",
+      "甜",
+      "多汁",
+      "润喉"
+    ]
+  },
+  {
+    "id": "youzi",
+    "name": "柚子",
+    "emoji": "🍊",
+    "category": "水果",
+    "price": 10,
+    "satiety": 8,
+    "tags": [
+      "水果",
+      "酸",
+      "甜",
+      "维C"
+    ]
+  },
+  {
+    "id": "dangao",
+    "name": "小蛋糕",
+    "emoji": "🍰",
+    "category": "甜品",
+    "price": 20,
+    "satiety": 14,
+    "tags": [
+      "甜",
+      "甜品",
+      "软",
+      "高热量",
+      "解压"
+    ]
+  },
+  {
+    "id": "bingqilin",
+    "name": "冰淇淋",
+    "emoji": "🍦",
+    "category": "甜品",
+    "price": 10,
+    "satiety": 8,
+    "tags": [
+      "甜",
+      "甜品",
+      "冰",
+      "解压"
+    ]
+  },
+  {
+    "id": "jianguo",
+    "name": "每日坚果",
+    "emoji": "🥜",
+    "category": "零食",
+    "price": 15,
+    "satiety": 10,
+    "tags": [
+      "零食",
+      "脆",
+      "硬",
+      "健康",
+      "高热量"
+    ]
+  },
+  {
+    "id": "qiaokeli",
+    "name": "巧克力",
+    "emoji": "🍫",
+    "category": "零食",
+    "price": 15,
+    "satiety": 8,
+    "tags": [
+      "甜",
+      "甜品",
+      "高热量",
+      "解压"
+    ]
+  },
+  {
+    "id": "shuanyangrou",
+    "name": "涮羊肉",
+    "emoji": "🍲",
+    "category": "热食",
+    "price": 58,
+    "satiety": 36,
+    "tags": [
+      "热",
+      "汤水",
+      "解压",
+      "聚餐"
+    ]
+  },
+  {
+    "id": "suanlafen",
+    "name": "酸辣粉",
+    "emoji": "🍜",
+    "category": "热食",
+    "price": 12,
+    "satiety": 22,
+    "tags": [
+      "辣",
+      "酸",
+      "热",
+      "汤水",
+      "解压"
+    ]
+  },
+  {
+    "id": "mifen",
+    "name": "米粉/米线",
+    "emoji": "🍜",
+    "category": "热食",
+    "price": 15,
+    "satiety": 24,
+    "tags": [
+      "热",
+      "汤水",
+      "解压",
+      "清淡"
+    ]
+  },
+  {
+    "id": "liangcai",
+    "name": "凉菜",
+    "emoji": "🥗",
+    "category": "小吃",
+    "price": 12,
+    "satiety": 14,
+    "tags": [
+      "凉",
+      "咸香",
+      "小吃",
+      "解压"
+    ]
+  }
+]

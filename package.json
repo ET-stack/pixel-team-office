@@ -1,0 +1,11 @@
+{
+  "name": "pixel-team-office",
+  "private": true,
+  "version": "0.1.0",
+  "description": "像素团队办公室 · 多角色 AI 协作办公室（像素小宠物 + 流式群聊 + 工具 / MCP）",
+  "scripts": {
+    "start": "node src/backend/src/server.js",
+    "dev:web": "pnpm --dir src/web dev",
+    "build:web": "pnpm --dir src/web build"
+  }
+}

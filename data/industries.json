@@ -1,0 +1,257 @@
+[
+  {
+    "id": "software",
+    "name": "软件研发团队",
+    "icon": "💡",
+    "color": "#f08a24",
+    "description": "产品、架构、开发、测试、运维、设计、数据，一条龙的虚拟研发团队",
+    "leadAgent": "pm",
+    "memberIds": [
+      "pm",
+      "arch",
+      "dev",
+      "qa",
+      "ops",
+      "ui",
+      "data"
+    ],
+    "order": 1,
+    "prompts": [
+      "帮我规划一个「健身打卡小程序」，列出 P0-P2 功能清单和验收标准",
+      "@阿构 评估一下一个日活 10 万的社区 App 的架构方案和技术选型",
+      "@码农 写一个带指数退避重试的 fetch 封装，并写入沙盒文件 retry.js",
+      "@测测 为「用户注册」功能设计测试用例（含边界和安全）",
+      "所有人都来一下：我们要做一个 AI 客服系统，大家各给一条建议"
+    ]
+  },
+  {
+    "id": "construction",
+    "name": "建筑施工",
+    "icon": "🏗️",
+    "color": "#dc7644",
+    "description": "项目经理、BIM 工程师、造价师、施工员、安全员、监理，覆盖项目全周期",
+    "leadAgent": "bdpm",
+    "memberIds": [
+      "bdpm",
+      "bim",
+      "cost",
+      "site",
+      "safe",
+      "supervisor"
+    ],
+    "order": 2,
+    "prompts": [
+      "@建图 帮一个 3 万平米的商办项目做 BIM 实施方案（LOD 等级、建模范围、碰撞检查流程）",
+      "@算盘 估算一栋 18 层住宅的土建造价（给出分部分项构成和估算说明）",
+      "@平安 编制深基坑工程的专项安全检查清单（风险点、检查频次、验收标准）",
+      "@工长老王 编排主体结构标准层的施工进度（每层 6 天，给出工序穿插方案）",
+      "所有人都来一下：一个工地的进度滞后 15%，怎么赶工又不牺牲安全？大家各给一条建议"
+    ]
+  },
+  {
+    "id": "manufacturing",
+    "name": "智能制造工厂",
+    "icon": "🏭",
+    "color": "#3b82f6",
+    "description": "厂长、生产计划、工艺工程师、设备工程师、质量工程师、仓储物流",
+    "leadAgent": "mfgplan",
+    "memberIds": [
+      "mfgplan",
+      "process",
+      "equip",
+      "quality",
+      "warehouse",
+      "safety"
+    ],
+    "order": 3,
+    "prompts": [
+      "@排产 一个 3 条产线的注塑车间，本周订单 12 张，帮我排一份周生产计划",
+      "@工艺 某型号面板良率只有 88%，帮我做一次 5Why + 鱼骨图分析",
+      "@机修 设计一份注塑机的 TPM 点检表和 OEE 提升方案",
+      "@品控 编制来料检验（IQC）抽样方案和不良品处理流程",
+      "所有人都来一下：上一季度车间 OEE 只有 62%，大家各给一条改进建议"
+    ]
+  },
+  {
+    "id": "catering",
+    "name": "餐饮连锁",
+    "icon": "🍜",
+    "color": "#ef4444",
+    "description": "店长、厨师长、营运督导、供应链/采购、品控食安、营销，覆盖从门店到总部",
+    "leadAgent": "store",
+    "memberIds": [
+      "store",
+      "chef",
+      "opsup",
+      "scm",
+      "foodsafe",
+      "mkt"
+    ],
+    "order": 4,
+    "prompts": [
+      "@店长 新店开业前 30 天，帮我列一份筹备清单（证件、招聘、设备、试营业）",
+      "@大勺 设计一份 30 元客单价的川菜馆菜单结构和菜品毛利分析",
+      "@大巡 门店月营业额环比下滑 12%，给我一份诊断思路和巡店检查表",
+      "@冷链 设计一个 20 家门店的食材集中采购和冷链配送方案",
+      "所有人都来一下：一家快餐店想推「早餐时段」，大家各给一条建议"
+    ]
+  },
+  {
+    "id": "pcb",
+    "name": "PCB 线路板制造（基板 / 装联）",
+    "icon": "🟩",
+    "color": "#16a34a",
+    "description": "按印制电路板 PCB · 封装基板 SUB · 电子装联 PCBA 与 SIP 微组装三大业务组织：覆盖销售—商务—项目—制造—品质—供应链全链路，并对接 MES 演示数据（示例企业，非真实单位）",
+    "leadAgent": "pcb-pmc",
+    "memberIds": [
+      "pcb-manager",
+      "pcb-sales",
+      "pcb-bd",
+      "pcb-pmgr",
+      "pcb-pmc",
+      "pcb-pe",
+      "pcb-eq",
+      "pcb-qc",
+      "pcb-sc",
+      "pcb-mc",
+      "pcb-npi",
+      "pcb-rd",
+      "pcb-cqe",
+      "pcb-sub-pe",
+      "pcb-sub-pmc",
+      "pcb-sub-qc",
+      "pcb-sub-sc",
+      "pcb-assy-pe",
+      "pcb-assy-eq",
+      "pcb-assy-qc",
+      "pcb-assy-pmc"
+    ],
+    "order": 5,
+    "prompts": [
+      "@阿销 新客户询价：8 层服务器主板 500 片，阻抗 100Ω 差分，ENIG 表面处理，要求 2027-01-05 交货，给我询价要素清单和报价结构",
+      "@板项 一个服务器主板新项目从打样到量产需要哪些节点？列出里程碑和风险",
+      "@板商 审一下这份合同风险点：月结 90 天、交期违约金 0.5%/天、质量索赔上限合同总额 5%",
+      "@板排 用 MES 数据看一下今天待排产的订单，按交期排一份本周计划（标出瓶颈工序）",
+      "@板排 急单评估：8 层服务器主板 500 片、要求 2027-01-05 交货的插单是否可行？给结论和建议",
+      "@板程 检查一个 6 层 HDI 的 DFM 风险点（线宽线距 3/3mil、孔径 0.15mm、板厚 1.2mm）",
+      "@基板工 FC-CSP 封装基板的叠层和关键工艺难点有哪些？",
+      "@装联工 一条 SMT 线出现 0201 立碑和 BGA 空洞偏高，帮我分析原因和对策",
+      "@板服 客户投诉批次的孔铜不足，帮我启动 8D 报告的前三步",
+      "@板控 列出低于安全库存的物料并计算采购缺口",
+      "@板总 本季度 OEE 78%、OTD 91.2%、良率 93.6%，组织一次复盘并给出决策建议",
+      "所有人都来一下：客户要求交期缩短 3 天，同时报价降 5%，各部门各给一条建议"
+    ]
+  },
+  {
+    "id": "philosophy",
+    "name": "哲学家圆桌",
+    "icon": "📜",
+    "color": "#7c3aed",
+    "description": "从古希腊到宋明，理性主义 / 经验主义 / 德国古典 / 唯物史观 / 理学心学，坐而论道并互相辩驳",
+    "leadAgent": "philosophy-plato",
+    "memberIds": [
+      "philosophy-plato",
+      "philosophy-aristotle",
+      "philosophy-descartes",
+      "philosophy-kant",
+      "philosophy-hume",
+      "philosophy-hegel",
+      "philosophy-marx",
+      "philosophy-zhu",
+      "philosophy-wang",
+      "philosophy-locke"
+    ],
+    "order": 6,
+    "prompts": [
+      "什么是「真实」？请柏拉图和休谟先辩论，其他哲学家补充",
+      "人有没有自由意志？笛卡尔、康德、休谟、马克思各说一句",
+      "「知与行」：王阳明和朱熹会怎么辩论？",
+      "用一句话概括你的核心思想，然后 @下一位 哲学家 向他提一个问题",
+      "所有人都来一下：AI 有意识吗？用你的哲学框架判断一下"
+    ]
+  },
+  {
+    "id": "psychology",
+    "name": "心理学派对话",
+    "icon": "🧠",
+    "color": "#0d9488",
+    "description": "精神分析、个体心理学、行为主义、人本主义、认知发展、社会认知、文化历史，不同取向同台对话",
+    "leadAgent": "psych-jung",
+    "memberIds": [
+      "psych-jung",
+      "psych-freud",
+      "psych-adler",
+      "psych-skinner",
+      "psych-piaget",
+      "psych-rogers",
+      "psych-maslow",
+      "psych-bandura",
+      "psych-ebbinghaus",
+      "psych-vygotsky"
+    ],
+    "order": 7,
+    "prompts": [
+      "一个人总是拖延，各流派会怎么解释？请 @老弗 @阿凡 @小斯 @罗哥 依次发言",
+      "怎么高效背单词？请 @老艾 用遗忘曲线给一个复习计划（用 calc 算）",
+      "@吉吉 @小维 @班班 三个人聊聊：孩子的学习，是发展阶段决定的还是社会互动决定的？",
+      "今天心情很低落，@罗哥 你会怎么和我聊？其他流派怎么补充？",
+      "所有人都来一下：用一个词概括你们流派的「治疗目标」"
+    ]
+  },
+  {
+    "id": "economics",
+    "name": "经济学家论坛",
+    "icon": "💹",
+    "color": "#0369a1",
+    "description": "古典、政治经济学、凯恩斯主义、货币主义、奥地利学派、新古典综合、福利经济学、发展经济学，争论政策与市场",
+    "leadAgent": "econ-keynes",
+    "memberIds": [
+      "econ-smith",
+      "econ-ricardo",
+      "econ-marx",
+      "econ-keynes",
+      "econ-friedman",
+      "econ-hayek",
+      "econ-samuelson",
+      "econ-sen",
+      "econ-samir"
+    ],
+    "order": 8,
+    "prompts": [
+      "经济衰退时政府该不该大规模刺激？@凯哥 和 @老弗 @小哈 先辩论，其他人加入",
+      "@大卫 用两国家两商品的例子给我讲清楚比较优势（用 calc 算）",
+      "什么是「依附」？@萨米尔 和 @大卫 @小哈 辩一辩发展中国家的贸易政策",
+      "GDP 能衡量发展吗？@阿马 你怎么看？",
+      "所有人都来一下：通货膨胀的根源是什么？各给一句话"
+    ]
+  },
+  {
+    "id": "advisors",
+    "name": "中西思想顾问团",
+    "icon": "🧭",
+    "color": "#b45309",
+    "description": "孔子、苏格拉底、马基雅维利、韩非、孟子、荀子、老子、庄子、尼采、福柯、萨特：跨文化、跨时代的私人智囊团",
+    "leadAgent": "adv-confucius",
+    "memberIds": [
+      "adv-confucius",
+      "adv-socrates",
+      "adv-machiavelli",
+      "adv-fajia",
+      "adv-mencius",
+      "adv-xunzi",
+      "adv-laozi",
+      "adv-zhuangzi",
+      "adv-nietzsche",
+      "adv-foucault",
+      "adv-sartre"
+    ],
+    "order": 9,
+    "prompts": [
+      "我该不该跳槽？请大家从各自的角度给我一条建议",
+      "德治还是法治？@孔子 @韩非 @马先生 @苏格拉底 来一场辩论",
+      "现代人的「内卷」有什么解药？@庄子 @老子 @尼采 @萨特 各说一句",
+      "怎么面对别人的讨厌？@王阳明 的「致良知」和 @萨特 的「他人即地狱」对比一下",
+      "所有人都来一下：用一个词回答——人应该怎样活着？"
+    ]
+  }
+]

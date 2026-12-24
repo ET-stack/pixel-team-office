@@ -1,0 +1,24 @@
+{
+  "name": "pixel-team-office-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "像素团队办公室前端：像素小宠物团队办公室 + 流式群聊 + 角色/工具/MCP 配置",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "2.3.2",
+    "element-plus": "2.9.11",
+    "markdown-it": "14.1.0",
+    "pinia": "3.0.4",
+    "vue": "3.5.48",
+    "vue-router": "4.5.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.4",
+    "vite": "6.4.6"
+  }
+}

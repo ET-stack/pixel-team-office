@@ -1,0 +1,23 @@
+{
+  "refresh_interval_seconds": 300,
+  "sites": {
+    "discovery": {
+      "enabled": true,
+      "label": "书生·端砚 Intern InkStone",
+      "page_url": "https://discovery.intern-ai.org.cn/token-plan/points",
+      "cookies": ""
+    },
+    "maas": {
+      "enabled": true,
+      "label": "云知声 MaaS",
+      "page_url": "https://maas.unisound.com/admin/subscript",
+      "cookies": ""
+    },
+    "qiniu": {
+      "enabled": true,
+      "label": "七牛云",
+      "page_url": "https://portal.qiniu.com/developer/user/profile",
+      "cookies": ""
+    }
+  }
+}

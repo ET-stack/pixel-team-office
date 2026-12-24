@@ -1,0 +1,10 @@
+{
+  "server": {
+    "port": 7900,
+    "host": "127.0.0.1"
+  },
+  "gateway": {
+    "url": "http://127.0.0.1:7865"
+  },
+  "modelsFile": "config/models.json"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "demo-private",
+    "name": "示例 · 私有人设小组",
+    "icon": "🧪",
+    "color": "#10b981",
+    "description": "占位示例行业：演示私有行业包、私有角色画像、投喂与像素小镇地图。可替换为自己的内容，或直接删除。",
+    "leadAgent": "demo-friend",
+    "memberIds": [
+      "demo-friend",
+      "demo-colleague"
+    ],
+    "order": 20,
+    "prompts": [
+      "@小满 用一句话介绍一下你自己",
+      "@阿禾 今天午饭吃什么好？",
+      "@所有人 周末有什么放松的小计划？"
+    ]
+  }
+]

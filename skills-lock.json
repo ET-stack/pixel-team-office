@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "humanizer-zh": {
+      "commit": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+      "computedHash": "19fe06f48c6c540268b33c3f88b26439506fa4186d1c0b27fda57acb3876dd66",
+      "skillPath": "SKILL.md",
+      "source": "op7418/Humanizer-zh",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

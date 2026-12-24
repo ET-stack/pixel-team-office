@@ -1,0 +1,10 @@
+{
+  "name": "pixel-team-office-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "像素团队办公室后端（零依赖 Node HTTP + SSE），调用本机模型网关，支持内置工具与 MCP",
+  "scripts": {
+    "start": "node src/server.js"
+  }
+}

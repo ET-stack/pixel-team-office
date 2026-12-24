@@ -1,0 +1,934 @@
+{
+ "plant": "示例 · 线路板智造工厂（演示数据）",
+ "date": "2026-12-22",
+ "orders": [
+  {
+   "order_no": "GD2026-1200",
+   "customer": "客户A",
+   "product": "功率器件封装基板",
+   "part_no": "PT2100-4L",
+   "layers": 4,
+   "qty": 300,
+   "order_type": "大批量",
+   "urgency": "特急",
+   "due_date": "2026-12-17",
+   "status": "待排产",
+   "current_stage": "终检",
+   "progress": 75,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1201",
+   "customer": "客户B",
+   "product": "功率器件封装基板",
+   "part_no": "PT2101-6L",
+   "layers": 6,
+   "qty": 200,
+   "order_type": "样板",
+   "urgency": "正常",
+   "due_date": "2026-12-50",
+   "status": "待排产",
+   "current_stage": "阻焊",
+   "progress": 0,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1202",
+   "customer": "客户B",
+   "product": "功率器件封装基板",
+   "part_no": "PT2102-4L",
+   "layers": 4,
+   "qty": 3000,
+   "order_type": "大批量",
+   "urgency": "正常",
+   "due_date": "2026-12-19",
+   "status": "生产中",
+   "current_stage": "内层",
+   "progress": 0,
+   "panel_size": "18×12in"
+  },
+  {
+   "order_no": "GD2026-1203",
+   "customer": "客户D",
+   "product": "高速背板",
+   "part_no": "PT2103-10L",
+   "layers": 10,
+   "qty": 50,
+   "order_type": "样板",
+   "urgency": "特急",
+   "due_date": "2026-12-61",
+   "status": "待排产",
+   "current_stage": "电测",
+   "progress": 0,
+   "panel_size": "18×12in"
+  },
+  {
+   "order_no": "GD2026-1204",
+   "customer": "客户G",
+   "product": "内存条板",
+   "part_no": "PT2104-10L",
+   "layers": 10,
+   "qty": 100,
+   "order_type": "大批量",
+   "urgency": "正常",
+   "due_date": "2026-12-44",
+   "status": "生产中",
+   "current_stage": "钻孔",
+   "progress": 75,
+   "panel_size": "18×12in"
+  },
+  {
+   "order_no": "GD2026-1205",
+   "customer": "客户D",
+   "product": "服务器主板",
+   "part_no": "PT2105-2L",
+   "layers": 2,
+   "qty": 50,
+   "order_type": "样板",
+   "urgency": "正常",
+   "due_date": "2026-12-16",
+   "status": "已完成",
+   "current_stage": "成型",
+   "progress": 100,
+   "panel_size": "20×16in"
+  },
+  {
+   "order_no": "GD2026-1206",
+   "customer": "客户G",
+   "product": "HDI 手机主板",
+   "part_no": "PT2106-10L",
+   "layers": 10,
+   "qty": 200,
+   "order_type": "大批量",
+   "urgency": "正常",
+   "due_date": "2026-12-42",
+   "status": "待排产",
+   "current_stage": "成型",
+   "progress": 0,
+   "panel_size": "20×16in"
+  },
+  {
+   "order_no": "GD2026-1207",
+   "customer": "客户C",
+   "product": "服务器主板",
+   "part_no": "PT2107-8L",
+   "layers": 8,
+   "qty": 50,
+   "order_type": "样板",
+   "urgency": "加急",
+   "due_date": "2026-12-41",
+   "status": "待检验",
+   "current_stage": "表面处理",
+   "progress": 75,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1208",
+   "customer": "客户C",
+   "product": "HDI 手机主板",
+   "part_no": "PT2108-12L",
+   "layers": 12,
+   "qty": 300,
+   "order_type": "大批量",
+   "urgency": "正常",
+   "due_date": "2026-12-12",
+   "status": "生产中",
+   "current_stage": "钻孔",
+   "progress": 0,
+   "panel_size": "20×16in"
+  },
+  {
+   "order_no": "GD2026-1209",
+   "customer": "客户A",
+   "product": "服务器主板",
+   "part_no": "PT2109-6L",
+   "layers": 6,
+   "qty": 200,
+   "order_type": "样板",
+   "urgency": "正常",
+   "due_date": "2026-12-53",
+   "status": "待排产",
+   "current_stage": "阻焊",
+   "progress": 60,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1210",
+   "customer": "客户F",
+   "product": "功率器件封装基板",
+   "part_no": "PT2110-12L",
+   "layers": 12,
+   "qty": 300,
+   "order_type": "大批量",
+   "urgency": "加急",
+   "due_date": "2026-12-33",
+   "status": "生产中",
+   "current_stage": "钻孔",
+   "progress": 40,
+   "panel_size": "18×12in"
+  },
+  {
+   "order_no": "GD2026-1211",
+   "customer": "客户H",
+   "product": "内存条板",
+   "part_no": "PT2111-6L",
+   "layers": 6,
+   "qty": 3000,
+   "order_type": "小批量",
+   "urgency": "正常",
+   "due_date": "2026-12-56",
+   "status": "生产中",
+   "current_stage": "钻孔",
+   "progress": 60,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1212",
+   "customer": "客户E",
+   "product": "HDI 手机主板",
+   "part_no": "PT2112-2L",
+   "layers": 2,
+   "qty": 500,
+   "order_type": "小批量",
+   "urgency": "正常",
+   "due_date": "2026-12-17",
+   "status": "待排产",
+   "current_stage": "终检",
+   "progress": 10,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1213",
+   "customer": "客户B",
+   "product": "汽车域控板",
+   "part_no": "PT2113-8L",
+   "layers": 8,
+   "qty": 300,
+   "order_type": "小批量",
+   "urgency": "特急",
+   "due_date": "2026-12-27",
+   "status": "待排产",
+   "current_stage": "成型",
+   "progress": 10,
+   "panel_size": "18×12in"
+  },
+  {
+   "order_no": "GD2026-1214",
+   "customer": "客户G",
+   "product": "服务器主板",
+   "part_no": "PT2114-12L",
+   "layers": 12,
+   "qty": 800,
+   "order_type": "小批量",
+   "urgency": "正常",
+   "due_date": "2026-12-48",
+   "status": "待排产",
+   "current_stage": "钻孔",
+   "progress": 75,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1215",
+   "customer": "客户E",
+   "product": "服务器主板",
+   "part_no": "PT2115-12L",
+   "layers": 12,
+   "qty": 100,
+   "order_type": "样板",
+   "urgency": "正常",
+   "due_date": "2026-12-32",
+   "status": "待排产",
+   "current_stage": "外层",
+   "progress": 90,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1216",
+   "customer": "客户H",
+   "product": "高速背板",
+   "part_no": "PT2116-4L",
+   "layers": 4,
+   "qty": 50,
+   "order_type": "大批量",
+   "urgency": "加急",
+   "due_date": "2026-12-49",
+   "status": "生产中",
+   "current_stage": "电测",
+   "progress": 40,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1217",
+   "customer": "客户C",
+   "product": "功率器件封装基板",
+   "part_no": "PT2117-4L",
+   "layers": 4,
+   "qty": 200,
+   "order_type": "小批量",
+   "urgency": "特急",
+   "due_date": "2026-12-28",
+   "status": "生产中",
+   "current_stage": "开料",
+   "progress": 75,
+   "panel_size": "20×16in"
+  },
+  {
+   "order_no": "GD2026-1218",
+   "customer": "客户D",
+   "product": "电源模块板",
+   "part_no": "PT2118-2L",
+   "layers": 2,
+   "qty": 3000,
+   "order_type": "小批量",
+   "urgency": "正常",
+   "due_date": "2026-12-54",
+   "status": "生产中",
+   "current_stage": "外层",
+   "progress": 90,
+   "panel_size": "18×12in"
+  },
+  {
+   "order_no": "GD2026-1219",
+   "customer": "客户C",
+   "product": "功率器件封装基板",
+   "part_no": "PT2119-10L",
+   "layers": 10,
+   "qty": 200,
+   "order_type": "小批量",
+   "urgency": "正常",
+   "due_date": "2026-12-43",
+   "status": "待检验",
+   "current_stage": "内层",
+   "progress": 40,
+   "panel_size": "20×16in"
+  },
+  {
+   "order_no": "GD2026-1220",
+   "customer": "客户G",
+   "product": "内存条板",
+   "part_no": "PT2120-4L",
+   "layers": 4,
+   "qty": 500,
+   "order_type": "小批量",
+   "urgency": "正常",
+   "due_date": "2026-12-30",
+   "status": "已完成",
+   "current_stage": "压合",
+   "progress": 0,
+   "panel_size": "20×16in"
+  },
+  {
+   "order_no": "GD2026-1221",
+   "customer": "客户G",
+   "product": "电源模块板",
+   "part_no": "PT2121-8L",
+   "layers": 8,
+   "qty": 1000,
+   "order_type": "小批量",
+   "urgency": "加急",
+   "due_date": "2026-12-58",
+   "status": "生产中",
+   "current_stage": "成型",
+   "progress": 100,
+   "panel_size": "20×16in"
+  },
+  {
+   "order_no": "GD2026-1222",
+   "customer": "客户D",
+   "product": "电源模块板",
+   "part_no": "PT2122-8L",
+   "layers": 8,
+   "qty": 300,
+   "order_type": "大批量",
+   "urgency": "特急",
+   "due_date": "2026-12-47",
+   "status": "已完成",
+   "current_stage": "终检",
+   "progress": 40,
+   "panel_size": "18×12in"
+  },
+  {
+   "order_no": "GD2026-1223",
+   "customer": "客户G",
+   "product": "内存条板",
+   "part_no": "PT2123-6L",
+   "layers": 6,
+   "qty": 200,
+   "order_type": "样板",
+   "urgency": "正常",
+   "due_date": "2026-12-60",
+   "status": "生产中",
+   "current_stage": "表面处理",
+   "progress": 60,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1224",
+   "customer": "客户C",
+   "product": "射频板",
+   "part_no": "PT2124-2L",
+   "layers": 2,
+   "qty": 50,
+   "order_type": "样板",
+   "urgency": "正常",
+   "due_date": "2026-12-27",
+   "status": "待排产",
+   "current_stage": "钻孔",
+   "progress": 25,
+   "panel_size": "18×12in"
+  },
+  {
+   "order_no": "GD2026-1225",
+   "customer": "客户F",
+   "product": "汽车域控板",
+   "part_no": "PT2125-6L",
+   "layers": 6,
+   "qty": 2000,
+   "order_type": "小批量",
+   "urgency": "正常",
+   "due_date": "2026-12-49",
+   "status": "生产中",
+   "current_stage": "钻孔",
+   "progress": 0,
+   "panel_size": "18×12in"
+  },
+  {
+   "order_no": "GD2026-1226",
+   "customer": "客户E",
+   "product": "内存条板",
+   "part_no": "PT2126-10L",
+   "layers": 10,
+   "qty": 800,
+   "order_type": "大批量",
+   "urgency": "特急",
+   "due_date": "2026-12-23",
+   "status": "待排产",
+   "current_stage": "成型",
+   "progress": 60,
+   "panel_size": "24×18in"
+  },
+  {
+   "order_no": "GD2026-1227",
+   "customer": "客户E",
+   "product": "HDI 手机主板",
+   "part_no": "PT2127-10L",
+   "layers": 10,
+   "qty": 200,
+   "order_type": "小批量",
+   "urgency": "加急",
+   "due_date": "2026-12-47",
+   "status": "待检验",
+   "current_stage": "压合",
+   "progress": 40,
+   "panel_size": "18×12in"
+  }
+ ],
+ "capacities": [
+  {
+   "stage": "开料",
+   "machines": 6,
+   "shift_hours": 22,
+   "utilization": 0.82,
+   "yield_rate": 0.995,
+   "daily_quota_board": 9000
+  },
+  {
+   "stage": "内层",
+   "machines": 8,
+   "shift_hours": 22,
+   "utilization": 0.85,
+   "yield_rate": 0.97,
+   "daily_quota_board": 3600
+  },
+  {
+   "stage": "压合",
+   "machines": 5,
+   "shift_hours": 22,
+   "utilization": 0.91,
+   "yield_rate": 0.96,
+   "daily_quota_board": 1200
+  },
+  {
+   "stage": "钻孔",
+   "machines": 32,
+   "shift_hours": 22,
+   "utilization": 0.94,
+   "yield_rate": 0.97,
+   "daily_quota_board": 5200
+  },
+  {
+   "stage": "沉铜电镀",
+   "machines": 4,
+   "shift_hours": 22,
+   "utilization": 0.88,
+   "yield_rate": 0.95,
+   "daily_quota_board": 4500
+  },
+  {
+   "stage": "外层",
+   "machines": 6,
+   "shift_hours": 22,
+   "utilization": 0.8,
+   "yield_rate": 0.96,
+   "daily_quota_board": 4200
+  },
+  {
+   "stage": "阻焊",
+   "machines": 6,
+   "shift_hours": 22,
+   "utilization": 0.78,
+   "yield_rate": 0.97,
+   "daily_quota_board": 6000
+  },
+  {
+   "stage": "表面处理",
+   "machines": 4,
+   "shift_hours": 22,
+   "utilization": 0.89,
+   "yield_rate": 0.98,
+   "daily_quota_board": 3000
+  },
+  {
+   "stage": "成型",
+   "machines": 12,
+   "shift_hours": 22,
+   "utilization": 0.75,
+   "yield_rate": 0.99,
+   "daily_quota_board": 8000
+  },
+  {
+   "stage": "电测",
+   "machines": 16,
+   "shift_hours": 24,
+   "utilization": 0.86,
+   "yield_rate": 0.98,
+   "daily_quota_board": 7000
+  },
+  {
+   "stage": "终检包装",
+   "machines": 10,
+   "shift_hours": 22,
+   "utilization": 0.7,
+   "yield_rate": 0.995,
+   "daily_quota_board": 8000
+  }
+ ],
+ "materials": [
+  {
+   "code": "CCL-FR4-1.6",
+   "name": "FR-4 覆铜板 1.6mm",
+   "unit": "张",
+   "stock": 860,
+   "safety_stock": 500,
+   "in_transit": 1200,
+   "lead_time_days": 7,
+   "unit_price": 380
+  },
+  {
+   "code": "CCL-FR4-0.8",
+   "name": "FR-4 覆铜板 0.8mm",
+   "unit": "张",
+   "stock": 320,
+   "safety_stock": 400,
+   "in_transit": 600,
+   "lead_time_days": 7,
+   "unit_price": 245
+  },
+  {
+   "code": "PP-2116",
+   "name": "半固化片 2116",
+   "unit": "卷",
+   "stock": 140,
+   "safety_stock": 100,
+   "in_transit": 200,
+   "lead_time_days": 10,
+   "unit_price": 420
+  },
+  {
+   "code": "PP-7628",
+   "name": "半固化片 7628",
+   "unit": "卷",
+   "stock": 90,
+   "safety_stock": 120,
+   "in_transit": 150,
+   "lead_time_days": 10,
+   "unit_price": 360
+  },
+  {
+   "code": "COPPER-1OZ",
+   "name": "铜箔 1OZ",
+   "unit": "卷",
+   "stock": 300,
+   "safety_stock": 150,
+   "in_transit": 100,
+   "lead_time_days": 14,
+   "unit_price": 520
+  },
+  {
+   "code": "DRYFILM",
+   "name": "感光干膜",
+   "unit": "卷",
+   "stock": 75,
+   "safety_stock": 60,
+   "in_transit": 0,
+   "lead_time_days": 14,
+   "unit_price": 280
+  },
+  {
+   "code": "INK-SM-GREEN",
+   "name": "阻焊油墨（绿）",
+   "unit": "桶",
+   "stock": 48,
+   "safety_stock": 30,
+   "in_transit": 0,
+   "lead_time_days": 5,
+   "unit_price": 1500
+  },
+  {
+   "code": "DRILL-0.25",
+   "name": "钻咀 0.25mm",
+   "unit": "支",
+   "stock": 6000,
+   "safety_stock": 8000,
+   "in_transit": 3000,
+   "lead_time_days": 5,
+   "unit_price": 12
+  },
+  {
+   "code": "AUTOLINE-CU",
+   "name": "电镀铜药水",
+   "unit": "L",
+   "stock": 5200,
+   "safety_stock": 3000,
+   "in_transit": 0,
+   "lead_time_days": 4,
+   "unit_price": 18
+  },
+  {
+   "code": "NICKEL-GOLD",
+   "name": "化镍金药水",
+   "unit": "L",
+   "stock": 900,
+   "safety_stock": 1500,
+   "in_transit": 400,
+   "lead_time_days": 12,
+   "unit_price": 220
+  }
+ ],
+ "equipment": [
+  {
+   "code": "DR-001",
+   "name": "机械钻机 #1",
+   "stage": "钻孔",
+   "status": "运行",
+   "oee": 0.86,
+   "last_maint": "2026-12-10",
+   "next_maint": "2027-01-10"
+  },
+  {
+   "code": "DR-007",
+   "name": "机械钻机 #7",
+   "stage": "钻孔",
+   "status": "维修中",
+   "oee": 0.41,
+   "last_maint": "2026-12-15",
+   "next_maint": "2026-12-25"
+  },
+  {
+   "code": "PM-002",
+   "name": "真空压合机 #2",
+   "stage": "压合",
+   "status": "运行",
+   "oee": 0.92,
+   "last_maint": "2026-11-28",
+   "next_maint": "2026-12-28"
+  },
+  {
+   "code": "PM-003",
+   "name": "真空压合机 #3",
+   "stage": "压合",
+   "status": "待保养",
+   "oee": 0.77,
+   "last_maint": "2026-10-20",
+   "next_maint": "2026-12-23"
+  },
+  {
+   "code": "LDI-001",
+   "name": "LDI 曝光机 #1",
+   "stage": "外层",
+   "status": "运行",
+   "oee": 0.83,
+   "last_maint": "2026-12-01",
+   "next_maint": "2027-01-05"
+  },
+  {
+   "code": "EP-001",
+   "name": "龙门电镀线 #1",
+   "stage": "沉铜电镀",
+   "status": "运行",
+   "oee": 0.88,
+   "last_maint": "2026-12-05",
+   "next_maint": "2027-01-15"
+  },
+  {
+   "code": "SM-004",
+   "name": "阻焊涂布线 #4",
+   "stage": "阻焊",
+   "status": "运行",
+   "oee": 0.79,
+   "last_maint": "2026-12-08",
+   "next_maint": "2027-01-08"
+  },
+  {
+   "code": "HS-002",
+   "name": "水平喷锡线 #2",
+   "stage": "表面处理",
+   "status": "停机",
+   "oee": 0.3,
+   "last_maint": "2026-12-12",
+   "next_maint": "2026-12-22"
+  },
+  {
+   "code": "AOI-006",
+   "name": "AOI 光学检测 #6",
+   "stage": "外层",
+   "status": "运行",
+   "oee": 0.9,
+   "last_maint": "2026-12-03",
+   "next_maint": "2027-01-03"
+  },
+  {
+   "code": "ET-011",
+   "name": "飞针电测机 #11",
+   "stage": "电测",
+   "status": "运行",
+   "oee": 0.81,
+   "last_maint": "2026-12-06",
+   "next_maint": "2027-01-06"
+  },
+  {
+   "code": "ET-012",
+   "name": "飞针电测机 #12",
+   "stage": "电测",
+   "status": "待保养",
+   "oee": 0.68,
+   "last_maint": "2026-11-20",
+   "next_maint": "2026-12-24"
+  },
+  {
+   "code": "RO-003",
+   "name": "数控锣板机 #3",
+   "stage": "成型",
+   "status": "运行",
+   "oee": 0.85,
+   "last_maint": "2026-12-09",
+   "next_maint": "2027-01-09"
+  }
+ ],
+ "wip": [
+  {
+   "order_no": "GD2026-1202",
+   "stage": "内层",
+   "qty": 1000,
+   "wait_hours": 61,
+   "queue_lots": 1
+  },
+  {
+   "order_no": "GD2026-1202",
+   "stage": "开料",
+   "qty": 2000,
+   "wait_hours": 16,
+   "queue_lots": 8
+  },
+  {
+   "order_no": "GD2026-1204",
+   "stage": "钻孔",
+   "qty": 33,
+   "wait_hours": 24,
+   "queue_lots": 2
+  },
+  {
+   "order_no": "GD2026-1204",
+   "stage": "压合",
+   "qty": 66,
+   "wait_hours": 45,
+   "queue_lots": 6
+  },
+  {
+   "order_no": "GD2026-1207",
+   "stage": "表面处理",
+   "qty": 16,
+   "wait_hours": 13,
+   "queue_lots": 6
+  },
+  {
+   "order_no": "GD2026-1207",
+   "stage": "阻焊",
+   "qty": 33,
+   "wait_hours": 20,
+   "queue_lots": 5
+  },
+  {
+   "order_no": "GD2026-1208",
+   "stage": "钻孔",
+   "qty": 100,
+   "wait_hours": 33,
+   "queue_lots": 9
+  },
+  {
+   "order_no": "GD2026-1208",
+   "stage": "压合",
+   "qty": 200,
+   "wait_hours": 7,
+   "queue_lots": 2
+  },
+  {
+   "order_no": "GD2026-1210",
+   "stage": "钻孔",
+   "qty": 100,
+   "wait_hours": 52,
+   "queue_lots": 11
+  },
+  {
+   "order_no": "GD2026-1210",
+   "stage": "压合",
+   "qty": 200,
+   "wait_hours": 37,
+   "queue_lots": 1
+  },
+  {
+   "order_no": "GD2026-1211",
+   "stage": "钻孔",
+   "qty": 1000,
+   "wait_hours": 34,
+   "queue_lots": 2
+  },
+  {
+   "order_no": "GD2026-1211",
+   "stage": "压合",
+   "qty": 2000,
+   "wait_hours": 23,
+   "queue_lots": 9
+  },
+  {
+   "order_no": "GD2026-1216",
+   "stage": "电测",
+   "qty": 16,
+   "wait_hours": 29,
+   "queue_lots": 7
+  },
+  {
+   "order_no": "GD2026-1216",
+   "stage": "成型",
+   "qty": 33,
+   "wait_hours": 39,
+   "queue_lots": 9
+  },
+  {
+   "order_no": "GD2026-1217",
+   "stage": "开料",
+   "qty": 66,
+   "wait_hours": 12,
+   "queue_lots": 12
+  },
+  {
+   "order_no": "GD2026-1217",
+   "stage": "开料",
+   "qty": 133,
+   "wait_hours": 32,
+   "queue_lots": 4
+  },
+  {
+   "order_no": "GD2026-1218",
+   "stage": "外层",
+   "qty": 1000,
+   "wait_hours": 62,
+   "queue_lots": 12
+  },
+  {
+   "order_no": "GD2026-1218",
+   "stage": "沉铜电镀",
+   "qty": 2000,
+   "wait_hours": 54,
+   "queue_lots": 5
+  },
+  {
+   "order_no": "GD2026-1219",
+   "stage": "内层",
+   "qty": 66,
+   "wait_hours": 29,
+   "queue_lots": 3
+  },
+  {
+   "order_no": "GD2026-1219",
+   "stage": "开料",
+   "qty": 133,
+   "wait_hours": 33,
+   "queue_lots": 1
+  },
+  {
+   "order_no": "GD2026-1221",
+   "stage": "成型",
+   "qty": 333,
+   "wait_hours": 37,
+   "queue_lots": 4
+  },
+  {
+   "order_no": "GD2026-1221",
+   "stage": "表面处理",
+   "qty": 666,
+   "wait_hours": 42,
+   "queue_lots": 7
+  },
+  {
+   "order_no": "GD2026-1223",
+   "stage": "表面处理",
+   "qty": 266,
+   "wait_hours": 60,
+   "queue_lots": 8
+  },
+  {
+   "order_no": "GD2026-1223",
+   "stage": "阻焊",
+   "qty": 533,
+   "wait_hours": 57,
+   "queue_lots": 6
+  },
+  {
+   "order_no": "GD2026-1225",
+   "stage": "钻孔",
+   "qty": 666,
+   "wait_hours": 65,
+   "queue_lots": 4
+  },
+  {
+   "order_no": "GD2026-1225",
+   "stage": "压合",
+   "qty": 1333,
+   "wait_hours": 71,
+   "queue_lots": 11
+  },
+  {
+   "order_no": "GD2026-1227",
+   "stage": "压合",
+   "qty": 1000,
+   "wait_hours": 28,
+   "queue_lots": 4
+  },
+  {
+   "order_no": "GD2026-1227",
+   "stage": "内层",
+   "qty": 2000,
+   "wait_hours": 21,
+   "queue_lots": 9
+  }
+ ],
+ "kpi": {
+  "oee": 0.78,
+  "yield_rate": 0.936,
+  "on_time_delivery": 0.912,
+  "otd_target": 0.95,
+  "scrap_rate": 0.064,
+  "wip_orders": 14
+ }
+}

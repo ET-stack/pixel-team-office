@@ -1,0 +1,8 @@
+{
+  "key": "software-team",
+  "name": "软件研发团队",
+  "description": "产品 → 架构 → 开发 → 测试 → 运维，一条龙的虚拟研发团队",
+  "leadAgent": "pm",
+  "memberIds": ["pm", "arch", "dev", "qa", "ops", "ui", "data"],
+  "collabHint": "需要其他角色协作时，在回复末尾写 [[SEND:角色id|要交代的任务]]，系统会自动把任务转给该角色并让对方回复你。可用角色：pm(产品经理 小产)、arch(架构师 阿构)、dev(全栈开发 码农)、qa(测试工程师 测测)、ops(运维 运维哥)、ui(UI设计师 美美)、data(数据分析师 数数)。"
+}

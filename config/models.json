@@ -1,0 +1,17 @@
+{
+  "defaultModel": "intern/deepseek-v4.1-flash-1017",
+  "freeChain": [
+    "intern/deepseek-v4.1-flash-1017",
+    "intern/qwen3.8-27b",
+    "qiniu/deepseek-v4.1-flash",
+    "unisound/u2-flash",
+    "intern/Sage-A1.5"
+  ],
+  "localFallback": [
+    "deepseek-v4.1-flash"
+  ],
+  "params": {
+    "temperature": 0.7,
+    "maxTokens": 2048
+  }
+}
